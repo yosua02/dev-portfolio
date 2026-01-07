@@ -1,0 +1,57 @@
+# Yosua Tahrea Kurniawan – Junior Software Developer
+
+Junior Software Developer with hands-on experience building backend and full-stack
+applications using Java, Spring Boot, C#, ASP.NET, SQL, and REST APIs.
+This portfolio showcases production-style projects focused on backend logic,
+authentication, data modelling, and real-world system design.
+
+## What I Build
+
+I focus on backend and full-stack projects that simulate real systems used in companies,
+including:
+- CRUD-based business applications
+- RESTful APIs
+- Role-based access control
+- Authentication and authorization
+- Relational database design
+- Clean, maintainable codebases
+
+## Featured Projects
+
+### 🔧 Helpdesk Ticketing System
+**Java, Spring Boot, MySQL, REST APIs**
+
+A production-style helpdesk platform with role-based access (User / Agent / Admin),
+ticket lifecycle management, comments, and audit logging.
+
+- RESTful API design
+- Role-based authorization
+- Relational database modelling
+- Backend validation and error handling
+
+## How I Work
+
+- I write code with readability and maintainability in mind
+- I commit frequently with clear commit messages
+- I structure projects to reflect real-world applications
+- I document setup, design decisions, and limitations
+
+## Core Technical Skills
+
+- Java, Spring Boot, REST APIs
+- C#, ASP.NET
+- SQL (MySQL, SQL Server)
+- Git & GitHub
+- Object-Oriented Programming
+- Relational Database Design
+
+## Currently Improving
+
+- Writing cleaner service-layer logic
+- Designing scalable REST APIs
+- Authentication and authorization patterns
+- Unit testing backend services
+
+
+
+
