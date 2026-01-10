@@ -19,7 +19,7 @@ including:
 ## Featured Projects
 
 ### 🔧 Helpdesk Ticketing System
-**Java, Spring Boot, MySQL, REST APIs**
+**Java, Spring Boot, MySQL, REST APIs, React**
 
 A production-style helpdesk platform with role-based access (User / Agent / Admin),
 ticket lifecycle management, comments, and audit logging.
@@ -38,7 +38,7 @@ ticket lifecycle management, comments, and audit logging.
 
 ## Core Technical Skills
 
-- Java, Spring Boot, REST APIs
+- Java, Spring Boot, REST APIs, React
 - C#, ASP.NET
 - SQL (MySQL, SQL Server)
 - Git & GitHub
